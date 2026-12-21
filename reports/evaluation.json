@@ -1,0 +1,30 @@
+{
+  "samples": 700,
+  "accuracy": 0.9586,
+  "precision": 0.9596,
+  "recall": 0.9437,
+  "f1": 0.9516,
+  "confusion_matrix": {
+    "tp": 285,
+    "fp": 12,
+    "tn": 386,
+    "fn": 17
+  },
+  "per_type_accuracy": {
+    "BENIGN": 0.9698,
+    "BruteForce": 0.9714,
+    "DDoS": 1.0,
+    "PortScan": 1.0,
+    "WebAttack": 0.8333
+  },
+  "top_features": [
+    "flow_duration",
+    "psh_flag_count",
+    "rst_flag_count",
+    "flow_bytes_per_s",
+    "ack_flag_count"
+  ],
+  "dataset": "synthetic CIC-IDS2017-style flows (no real traffic)",
+  "train_samples": 2100,
+  "test_samples": 700
+}
